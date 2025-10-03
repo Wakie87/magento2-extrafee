@@ -1,32 +1,32 @@
 <?php
 /**
- * MagePrince
+ * Fitchs
  *
  * NOTICE OF LICENSE
  *
- * This source file is subject to the mageprince.com license that is
+ * This source file is subject to the fitchs.com.au license that is
  * available through the world-wide-web at this URL:
- * https://mageprince.com/end-user-license-agreement
+ * https://fitchs.com.au/end-user-license-agreement
  *
  * DISCLAIMER
  *
  * Do not edit or add to this file if you wish to upgrade this extension to newer
  * version in the future.
  *
- * @category    MagePrince
- * @package     Mageprince_Extrafee
- * @copyright   Copyright (c) MagePrince (https://mageprince.com/)
- * @license     https://mageprince.com/end-user-license-agreement
+ * @category    Fitchs
+ * @package     Fitchs_Extrafee
+ * @copyright   Copyright (c) Fitchs (https://fitchs.com.au/)
+ * @license     https://fitchs.com.au/end-user-license-agreement
  */
 
-namespace Mageprince\Extrafee\Controller\Adminhtml\Extrafee;
+namespace Fitchs\Extrafee\Controller\Adminhtml\Extrafee;
 
 use Magento\Backend\App\Action;
 use Magento\Backend\App\Action\Context;
 use Magento\Framework\App\Config\Storage\WriterInterface;
 use Magento\Framework\App\Request\DataPersistorInterface;
 use Magento\Framework\Controller\ResultInterface;
-use Mageprince\Extrafee\Model\Config\DefaultConfig;
+use Fitchs\Extrafee\Model\Config\DefaultConfig;
 use Magento\SalesRule\Model\Rule;
 
 class Save extends Action
@@ -90,7 +90,7 @@ class Save extends Action
             );
         }
 
-        $this->dataPersistor->set('mageprince_extrafee', $data);
+        $this->dataPersistor->set('fitchs_extrafee', $data);
         return $resultRedirect->setPath('*/*/edit');
     }
 }

@@ -2,7 +2,6 @@
 
 The Extra Fee extension enables store admins to add additional charge to customer order. It allows the creation of unlimited rules based on flexible conditions, ensuring that extra fee are applied only when specific criteria are met.
 
-#### ⚠️ Note: This extension supports only a single extra fee. If you need to apply multiple extra fees based on flexible rules and conditions, check out the <a href="https://commercemarketplace.adobe.com/mageprince-module-extrafee-pro.html">Mageprince Extra Fee Pro</a> extension.
 
 # ✅ Compatibility
 
@@ -33,7 +32,7 @@ The Extra Fee extension enables store admins to add additional charge to custome
 Run the following Magento CLI commands:
 
 ```
-composer require mageprince/magento2-extrafee
+composer require fitchs/magento2-extrafee
 php bin/magento setup:upgrade
 php bin/magento setup:di:compile
 php bin/magento setup:static-content:deploy
@@ -41,7 +40,7 @@ php bin/magento setup:static-content:deploy
 
 ### 2. Manual Installation
 
-Copy the content of the repo to the Magento 2 `app/code/Mageprince/Extrafee`
+Copy the content of the repo to the Magento 2 `app/code/Fitchs/Extrafee`
 
 Run the following Magento CLI commands:
 ```
@@ -56,7 +55,7 @@ Want to contribute to this extension? The quickest way is to <a href="https://he
 
 # 🛠 Support
 
-If you encounter any problems or bugs, please <a href="https://github.com/mageprince/magento2-extrafee/issues">open an issue</a> on GitHub.
+If you encounter any problems or bugs, please <a href="https://github.com/fitchs/magento2-extrafee/issues">open an issue</a> on GitHub.
 
 # 📸 Screenshots
 

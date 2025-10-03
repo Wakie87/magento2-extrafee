@@ -1,38 +1,38 @@
 <?xml version="1.0"?>
 <!--
 /**
- * MagePrince
+ * Fitchs
  *
  * NOTICE OF LICENSE
  *
- * This source file is subject to the mageprince.com license that is
+ * This source file is subject to the fitchs.com.au license that is
  * available through the world-wide-web at this URL:
- * https://mageprince.com/end-user-license-agreement
+ * https://fitchs.com.au/end-user-license-agreement
  *
  * DISCLAIMER
  *
  * Do not edit or add to this file if you wish to upgrade this extension to newer
  * version in the future.
  *
- * @category    MagePrince
- * @package     Mageprince_Extrafee
- * @copyright   Copyright (c) MagePrince (https://mageprince.com/)
- * @license     https://mageprince.com/end-user-license-agreement
+ * @category    Fitchs
+ * @package     Fitchs_Extrafee
+ * @copyright   Copyright (c) Fitchs (https://fitchs.com.au/)
+ * @license     https://fitchs.com.au/end-user-license-agreement
  */
 -->
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
     <system>
-        <tab id="mageprince" translate="label" sortOrder="110" class="mageprince-tab">
-            <label>Mageprince Extensions</label>
+        <tab id="fitchs" translate="label" sortOrder="110" class="fitchs-tab">
+            <label>Fitchs Extensions</label>
         </tab>
         <section id="extrafee" translate="label" type="text" sortOrder="320" showInDefault="1" showInWebsite="1" showInStore="1">
             <class>separator-top</class>
             <label>Extra Fee</label>
-            <tab>mageprince</tab>
-            <resource>Mageprince_Extrafee::extrafee_settings</resource>
-            <group id="mageprince_info" translate="label" type="text" sortOrder="1" showInDefault="1" showInWebsite="1" showInStore="1">
-                <label>Mageprince Info</label>
-                <frontend_model>Mageprince\Extrafee\Block\Adminhtml\System\Config\Info</frontend_model>
+            <tab>fitchs</tab>
+            <resource>Fitchs_Extrafee::extrafee_settings</resource>
+            <group id="fitchs_info" translate="label" type="text" sortOrder="1" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>Fitchs Info</label>
+                <frontend_model>Fitchs\Extrafee\Block\Adminhtml\System\Config\Info</frontend_model>
             </group>
             <group id="general" translate="label" type="text" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
                 <label>General Settings</label>
@@ -52,18 +52,18 @@
                 <label>Fee Settings</label>
                 <field id="pricetype" translate="label" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
                     <label>Price Type</label>
-                    <source_model>Mageprince\Extrafee\Model\Config\Source\PriceType</source_model>
+                    <source_model>Fitchs\Extrafee\Model\Config\Source\PriceType</source_model>
                 </field>
                 <field id="include_shipping" translate="label" type="select" sortOrder="14" showInDefault="1" showInWebsite="1" showInStore="1">
                     <label>Include shipping in subtotal </label>
-                    <source_model>Mageprince\Extrafee\Model\Config\Source\Calculation</source_model>
+                    <source_model>Fitchs\Extrafee\Model\Config\Source\Calculation</source_model>
                     <depends>
                         <field id="pricetype">1</field>
                     </depends>
                 </field>
                 <field id="include_discount" translate="label" type="select" sortOrder="15" showInDefault="1" showInWebsite="1" showInStore="1">
                     <label>Include discount in subtotal</label>
-                    <source_model>Mageprince\Extrafee\Model\Config\Source\Calculation</source_model>
+                    <source_model>Fitchs\Extrafee\Model\Config\Source\Calculation</source_model>
                     <depends>
                         <field id="pricetype">1</field>
                     </depends>

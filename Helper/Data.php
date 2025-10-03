@@ -1,33 +1,33 @@
 <?php
 /**
- * MagePrince
+ * Fitchs
  *
  * NOTICE OF LICENSE
  *
- * This source file is subject to the mageprince.com license that is
+ * This source file is subject to the fitchs.com.au license that is
  * available through the world-wide-web at this URL:
- * https://mageprince.com/end-user-license-agreement
+ * https://fitchs.com.au/end-user-license-agreement
  *
  * DISCLAIMER
  *
  * Do not edit or add to this file if you wish to upgrade this extension to newer
  * version in the future.
  *
- * @category    MagePrince
- * @package     Mageprince_Extrafee
- * @copyright   Copyright (c) MagePrince (https://mageprince.com/)
- * @license     https://mageprince.com/end-user-license-agreement
+ * @category    Fitchs
+ * @package     Fitchs_Extrafee
+ * @copyright   Copyright (c) Fitchs (https://fitchs.com.au/)
+ * @license     https://fitchs.com.au/end-user-license-agreement
  */
 
-namespace Mageprince\Extrafee\Helper;
+namespace Fitchs\Extrafee\Helper;
 
 use Magento\Config\Model\ResourceModel\Config\Data\CollectionFactory as ConfigDataCollection;
 use Magento\Framework\App\Helper\AbstractHelper;
 use Magento\Framework\App\Helper\Context;
 use Magento\Framework\App\State;
 use Magento\Store\Model\ScopeInterface;
-use Mageprince\Base\Helper\Data as BaseHelper;
-use Mageprince\Extrafee\Model\Config\DefaultConfig;
+use Fitchs\Base\Helper\Data as BaseHelper;
+use Fitchs\Extrafee\Model\Config\DefaultConfig;
 
 class Data extends AbstractHelper
 {

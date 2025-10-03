@@ -10,15 +10,15 @@ define([
     'use strict';
     return Component.extend({
         defaults: {
-            template: 'Mageprince_Extrafee/checkout/cart/totals/fee'
+            template: 'Fitchs_Extrafee/checkout/cart/totals/fee'
         },
         totals: quote.getTotals(),
-        title: window.checkoutConfig.mageprince_extrafee.title,
-        description: window.checkoutConfig.mageprince_extrafee.description,
-        isTaxEnabled: window.checkoutConfig.mageprince_extrafee.isTaxEnabled,
-        displayBoth: window.checkoutConfig.mageprince_extrafee.displayBoth,
-        displayInclTax: window.checkoutConfig.mageprince_extrafee.displayInclTax,
-        displayExclTax: window.checkoutConfig.mageprince_extrafee.displayExclTax,
+        title: window.checkoutConfig.fitchs_extrafee.title,
+        description: window.checkoutConfig.fitchs_extrafee.description,
+        isTaxEnabled: window.checkoutConfig.fitchs_extrafee.isTaxEnabled,
+        displayBoth: window.checkoutConfig.fitchs_extrafee.displayBoth,
+        displayInclTax: window.checkoutConfig.fitchs_extrafee.displayInclTax,
+        displayExclTax: window.checkoutConfig.fitchs_extrafee.displayExclTax,
 
         /**
          * Check is show extra fee

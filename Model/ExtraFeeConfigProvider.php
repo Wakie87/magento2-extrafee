@@ -1,28 +1,28 @@
 <?php
 /**
- * MagePrince
+ * Fitchs
  *
  * NOTICE OF LICENSE
  *
- * This source file is subject to the mageprince.com license that is
+ * This source file is subject to the fitchs.com.au license that is
  * available through the world-wide-web at this URL:
- * https://mageprince.com/end-user-license-agreement
+ * https://fitchs.com.au/end-user-license-agreement
  *
  * DISCLAIMER
  *
  * Do not edit or add to this file if you wish to upgrade this extension to newer
  * version in the future.
  *
- * @category    MagePrince
- * @package     Mageprince_Extrafee
- * @copyright   Copyright (c) MagePrince (https://mageprince.com/)
- * @license     https://mageprince.com/end-user-license-agreement
+ * @category    Fitchs
+ * @package     Fitchs_Extrafee
+ * @copyright   Copyright (c) Fitchs (https://fitchs.com.au/)
+ * @license     https://fitchs.com.au/end-user-license-agreement
  */
 
-namespace Mageprince\Extrafee\Model;
+namespace Fitchs\Extrafee\Model;
 
 use Magento\Checkout\Model\ConfigProviderInterface;
-use Mageprince\Extrafee\Helper\Data as FeeHelper;
+use Fitchs\Extrafee\Helper\Data as FeeHelper;
 
 class ExtraFeeConfigProvider implements ConfigProviderInterface
 {
@@ -51,7 +51,7 @@ class ExtraFeeConfigProvider implements ConfigProviderInterface
         $displayInclTax = $this->helper->displayInclTax();
 
         $extraFeeConfig = [
-            'mageprince_extrafee' => [
+            'fitchs_extrafee' => [
                 'isEnabled' => $this->helper->isEnable(),
                 'title' => $this->helper->getTitle(),
                 'description' => $this->helper->getDescription(),

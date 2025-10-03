@@ -1,25 +1,25 @@
 <?php
 /**
- * MagePrince
+ * Fitchs
  *
  * NOTICE OF LICENSE
  *
- * This source file is subject to the mageprince.com license that is
+ * This source file is subject to the fitchs.com.au license that is
  * available through the world-wide-web at this URL:
- * https://mageprince.com/end-user-license-agreement
+ * https://fitchs.com.au/end-user-license-agreement
  *
  * DISCLAIMER
  *
  * Do not edit or add to this file if you wish to upgrade this extension to newer
  * version in the future.
  *
- * @category    MagePrince
- * @package     Mageprince_Extrafee
- * @copyright   Copyright (c) MagePrince (https://mageprince.com/)
- * @license     https://mageprince.com/end-user-license-agreement
+ * @category    Fitchs
+ * @package     Fitchs_Extrafee
+ * @copyright   Copyright (c) Fitchs (https://fitchs.com.au/)
+ * @license     https://fitchs.com.au/end-user-license-agreement
  */
 
-namespace Mageprince\Extrafee\Block\Adminhtml\System\Config;
+namespace Fitchs\Extrafee\Block\Adminhtml\System\Config;
 
 use Magento\Config\Block\System\Config\Form\Fieldset;
 use Magento\Framework\Data\Form\Element\AbstractElement;
@@ -35,8 +35,8 @@ class Info extends Fieldset
     public function render(AbstractElement $element)
     {
         //@codingStandardsIgnoreStart
-        $html = '<div class="mageprince-info" style="margin-bottom: 20px;"><span class="message success">';
-        $html .= 'Please check pro version <a target="_blank" href="https://marketplace.magento.com/mageprince-module-extrafee-pro.html">Extra Fee Pro</a> to add multiple extra fees.';
+        $html = '<div class="fitchs-info" style="margin-bottom: 20px;"><span class="message success">';
+        $html .= 'Please check pro version <a target="_blank" href="https://marketplace.magento.com/fitchs-module-extrafee-pro.html">Extra Fee Pro</a> to add multiple extra fees.';
         $html .= '</span></div>';
         return $html;
         // @codingStandardsIgnoreEnd

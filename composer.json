@@ -1,25 +1,25 @@
 {
-    "name": "mageprince/module-extrafee",
+    "name": "fitchs/module-extrafee",
     "description": "Magento 2 Add Extra Fee To Order",
-    "homepage": "https://github.com/mageprince/magento2-extrafee",
+    "homepage": "https://github.com/fitchs/magento2-extrafee",
     "type": "magento2-module",
     "version": "3.0.1",
     "license": "GPL-3.0-or-later",
     "authors": [
         {
-            "name": "Mageprince",
-            "email": "contact@mageprince.com"
+            "name": "Fitchs",
+            "email": "contact@fitchs.com.au"
         }
     ],
     "support": {
-        "issues": "https://github.com/mageprince/magento2-extrafee/issues"
+        "issues": "https://github.com/fitchs/magento2-extrafee/issues"
     },
     "autoload": {
         "files": [
             "registration.php"
         ],
         "psr-4": {
-            "Mageprince\\Extrafee\\": ""
+            "Fitchs\\Extrafee\\": ""
         }
     }
 }
